@@ -1,0 +1,15 @@
+﻿# Data and generated artifacts
+*.pkl
+pkl/
+out/
+results/
+results579/
+formulas/
+formulas579/
+logdata/
+logdata579/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.csv
+*.xlsx

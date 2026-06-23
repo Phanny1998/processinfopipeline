@@ -1,0 +1,64 @@
+{
+  "case_id_col": "case_id",
+  "activity_col": "activity",
+  "timestamp_col": "Complete Timestamp",
+  "dynamic_cat_cols": [
+    "activity",
+    "resource"
+  ],
+  "static_cat_cols": [
+    "scenario",
+    "method",
+    "process"
+  ],
+  "dynamic_num_cols": [
+    "activity_duration",
+    "timesincelastevent",
+    "timesincecasestart",
+    "event_nr",
+    "open_cases"
+  ],
+  "static_num_cols": [
+    "l",
+    "simulation_run"
+  ],
+  "regression_activities": [
+    "LINE_1_ASSEMBLY1",
+    "LINE_2_ASSEMBLY1",
+    "LINE_3_ASSEMBLY1",
+    "LINE_4_ASSEMBLY1",
+    "LINE_5_ASSEMBLY1",
+    "ASSEMBLY2_LINE_1",
+    "ASSEMBLY2_LINE_2",
+    "MOULDING_MACHINE_1",
+    "MOULDING_MACHINE_2",
+    "MOULDING_MACHINE_3",
+    "MOULDING_MACHINE_4",
+    "MOULDING_MACHINE_5",
+    "PACKAGING_LINE_1",
+    "PACKAGING_LINE_2",
+    "PACKAGING_LINE_3",
+    "SORTING_ROBOT_1",
+    "INSPECTION_1_LINE_1",
+    "INSPECTION_1_LINE_2",
+    "INSPECTION_2_LINE_1",
+    "INSPECTION_2_LINE_2",
+    "INSPECTION_3_LINE_1",
+    "INSPECTION_3_LINE_2"
+  ],
+  "gateways": [
+    "MACHINE_ASSEMBLY_1",
+    "MACHINE_ASSEMBLY_2",
+    "MACHINE_MOULDING",
+    "MACHINE_PACKAGING",
+    "MACHINE_INSPECTION_1",
+    "MACHINE_INSPECTION_2",
+    "MACHINE_INSPECTION_3",
+    "QC_AFTER_ASSEMBLY_1",
+    "QC_AFTER_ASSEMBLY_2",
+    "QC_AFTER_MOULDING",
+    "QC_AFTER_PACKAGING",
+    "QC_AFTER_SORTING"
+  ],
+  "max_prefix_length": 10
+}
