@@ -1,0 +1,14 @@
+{
+   "remtime2": {
+      "zero_combined": {
+         "xgb": {
+            "n_estimators": 925,
+            "learning_rate": 0.052849383912035,
+            "subsample": 0.8561502954729096,
+            "max_depth": 3,
+            "colsample_bytree": 0.5821690022445277,
+            "min_child_weight": 1
+         }
+      }
+   }
+}

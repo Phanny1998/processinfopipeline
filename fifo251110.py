@@ -291,11 +291,11 @@ if __name__ == "__main__":
     else:
         # ------- factorized experiments (small grid to verify) -------
         styles   = ["pooled", "hybrid30", "dedicated"]
-        counts   = ["C1"]      # try ["C1","C2"] later
-        variants = [1]        # e.g., 6/18/36
-        acts     = [5, 8, 12]         # e.g., 5/8/12/16/...
-        qc_lvls  = [1.0, 0.99, 0.97]      # try 0.99/0.97/0.95
-        hets     = ["strong_all", "mild_all", "identical"]  # or "mild_all", "strong_A1"
+        counts   = ["C1"]      #baseline capacity configuration
+        variants = [1]        #single job class (see methodology)
+        acts     = [5, 8, 12]
+        qc_lvls  = [1.0, 0.99, 0.97]
+        hets     = ["strong_all", "mild_all", "identical"]
 
         for l in ARRIVAL_RATES:
             for style in styles:

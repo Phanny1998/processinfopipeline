@@ -203,7 +203,7 @@ else:
     home_dir = home_dirs[0]
 
 # --- Folders matched to LL Code 1 ---
-logs_dir = r"F:\Phan_KLU\simulrerun260616\out\251110\event_logs_processed_UNIFORM"
+logs_dir = r"F:\Phan_KLU\simulrerun260619\out\251110\event_logs_processed_UNIFORM"
 results_dir = "results/validation/"
 detailed_results_dir = "results/detailed/"
 
