@@ -374,8 +374,10 @@ else:
     home_dir = home_dirs[0]
 
 logs_dir = r"F:\Phan_KLU\simulrerun260619\out\251110\event_logs_processed_UNIFORM"
-results_dir = "results/validation/"
-detailed_results_dir = "results/detailed/"
+results_dir = "results/validation_cycletime/"
+#results_dir = "results/validation/"
+#detailed_results_dir = "results/detailed/"
+detailed_results_dir = "results/detailed_cycletime/"
 
 # Output filenames
 method_name = "SES_Alpha01_continuous"
@@ -509,11 +511,13 @@ with open(outfile, 'w') as fout:
 
         # 5. Make Predictions
         pred_remtime = []
+        pred_total_list = []                      # ADD
         for cid, elapsed in zip(case_ids, elapsed_time):
             # Strip prefix suffix so the lookup matches the original-ID keys
             # of forecast_map (no-op if IDs are not suffixed).
             original_id = get_original_case_id(cid)
             pred_total = forecast_map.get(original_id, 0)
+            pred_total_list.append(pred_total)    # ADD
             rem = pred_total - elapsed
             if rem < 0:
                 rem = 0
@@ -527,7 +531,9 @@ with open(outfile, 'w') as fout:
             "cls": "SES_Alpha01",
             "nr_events": nr_events,
             "predicted": pred_remtime,
+            "predicted_total": np.array(pred_total_list), 
             "actual": actual_remtime,
+            "actual_total": actual_remtime + elapsed_time, 
             "case_id": case_ids
         })
         detailed_results = pd.concat([detailed_results, current_results], axis=0)

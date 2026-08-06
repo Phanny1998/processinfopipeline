@@ -204,8 +204,10 @@ else:
 
 # --- Folders matched to LL Code 1 ---
 logs_dir = r"F:\Phan_KLU\simulrerun260619\out\251110\event_logs_processed_UNIFORM"
-results_dir = "results/validation/"
-detailed_results_dir = "results/detailed/"
+#results_dir = "results/validation/"
+results_dir = "results/validation_cycletime/"
+#detailed_results_dir = "results/detailed/"
+detailed_results_dir = "results/detailed_cycletime/"
 
 method_name = "QT_LittlesLaw"
 outfile = os.path.join(home_dir, results_dir,
@@ -383,6 +385,7 @@ with open(outfile, 'w') as fout:
 
         # 7. Make Predictions
         pred_remtime = []
+        pred_total_list = []                          # ADD
         for i, t in enumerate(current_timestamps):
             # Strip prefix suffix to get original case ID for lock-in
             original_id = get_original_case_id(case_ids[i])
@@ -401,6 +404,7 @@ with open(outfile, 'w') as fout:
 
             # Always use locked-in W, subtract current elapsed time
             W_locked = case_initial_prediction[original_id]
+            pred_total_list.append(W_locked)          # ADD
             rem = max(W_locked - elapsed_time[i], 0)
             pred_remtime.append(rem)
 
@@ -412,7 +416,9 @@ with open(outfile, 'w') as fout:
             "cls": "QT_LittlesLaw",
             "nr_events": nr_events,
             "predicted": pred_remtime,
+            "predicted_total": np.array(pred_total_list),      # ADD
             "actual": actual_remtime,
+            "actual_total": actual_remtime + elapsed_time,     # ADD
             "case_id": case_ids
         })
         detailed_results = pd.concat([detailed_results, current_results], axis=0)

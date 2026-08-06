@@ -13,17 +13,17 @@ set OPTIM_NITER=20
 
 REM What to run (1 = Yes, 0 = No)
 set RUN_DIRECT=0
-set RUN_FA2=1
+set RUN_FA2=0
 set RUN_SES=1
 set RUN_QT=1
 
 REM Set to 1 only if tuning hyperparameters (keep 0 for baselines)
-set DO_OPTIMIZE=1
+set DO_OPTIMIZE=0
 
 echo Running: %~f0
 echo DO_OPTIMIZE ^(before loop^)=%DO_OPTIMIZE%
 
-for /f "usebackq delims=" %%D in ("list_1.txt") do (
+for /f "usebackq delims=" %%D in ("dataset_uniform.txt") do (
   echo DO_OPTIMIZE ^(in loop^)=!DO_OPTIMIZE!  
   echo ==================================================
   echo DATASET: %%D

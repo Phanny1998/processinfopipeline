@@ -1,4 +1,4 @@
-﻿FIFO_EXP_l0.28_dedicated_C1_V1_A12_QC100_identical.csv
+FIFO_EXP_l0.28_dedicated_C1_V1_A12_QC100_identical.csv
 FIFO_EXP_l0.28_dedicated_C1_V1_A12_QC100_mild_all.csv
 FIFO_EXP_l0.28_dedicated_C1_V1_A12_QC97_identical.csv
 FIFO_EXP_l0.28_dedicated_C1_V1_A12_QC97_mild_all.csv
